@@ -1,0 +1,5 @@
+bmi_category,patient_count,stroke_count,stroke_rate_pct
+Underweight,349,1,0.29
+Normal,1230,35,2.85
+Overweight,1610,115,7.14
+Obese,1920,98,5.1

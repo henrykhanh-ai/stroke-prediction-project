@@ -1,0 +1,4 @@
+age_group,patient_count,stroke_count,stroke_rate_pct
+Child (0-17),856,2,0.23
+Adult (18-59),2877,66,2.29
+Senior (60+),1376,181,13.15

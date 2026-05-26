@@ -1,0 +1,5 @@
+smoking_status,patient_count,stroke_count,stroke_rate_pct
+formerly smoked,884,70,7.92
+smokes,789,42,5.32
+never smoked,1892,90,4.76
+Unknown,1544,47,3.04
